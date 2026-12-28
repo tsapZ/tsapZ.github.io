@@ -3,133 +3,236 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Skylanders on PC: Core of Light</title>
-  <meta name="description" content="Native PC ports of the six Xbox 360 Skylanders games, and Core of Light, the launcher that sets them up from your own discs. No emulator, made for a controller.">
-  <meta property="og:title" content="Skylanders on PC: Core of Light">
-  <meta property="og:description" content="Native PC ports of the six Xbox 360 Skylanders games, from your own discs. No emulator, made for a controller.">
-  <meta property="og:image" content="https://tsapz.github.io/banner.png">
-  <meta name="theme-color" content="#0b1230">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <title>Core of Light: the six Skylanders games on PC</title>
+  <meta name="description" content="Play the six Xbox 360 Skylanders games on your PC, from your own discs. No emulator: native ports, and one launcher that sets them up. A free fan project.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tsapz.github.io/">
+  <meta property="og:title" content="Core of Light: the six Skylanders games on PC">
+  <meta property="og:description" content="Native ports of the six Xbox 360 Skylanders games, from your own discs, and one launcher that sets them up.">
+  <meta property="og:image" content="https://tsapz.github.io/banner.jpg">
+  <meta name="theme-color" content="#081330">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="preload" href="fonts/NotoSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/NotoSans-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <div class="sky" aria-hidden="true"></div>
+<body id="top">
+  <a class="skip" href="#main">Skip to the content</a>
 
-  <header class="hero">
-    <svg class="emblem" viewBox="0 0 200 200" aria-hidden="true">
-      <defs>
-        <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stop-color="#fff6d8" stop-opacity="0.9"/>
-          <stop offset="45%" stop-color="#ffcc40" stop-opacity="0.35"/>
-          <stop offset="100%" stop-color="#ffcc40" stop-opacity="0"/>
-        </radialGradient>
-      </defs>
-      <circle cx="100" cy="100" r="96" fill="url(#glow)"/>
-      <circle cx="100" cy="100" r="84" fill="none" stroke="#c8a44a" stroke-opacity="0.55" stroke-width="1.5"/>
-      <g fill="#ffd25e">
-        <polygon points="100,8 112,88 100,100 88,88"/>
-        <polygon points="192,100 112,112 100,100 112,88"/>
-        <polygon points="100,192 88,112 100,100 112,112"/>
-        <polygon points="8,100 88,88 100,100 88,112"/>
-        <polygon points="160,40 108,96 100,100 104,92" opacity="0.85"/>
-        <polygon points="160,160 104,108 100,100 108,104" opacity="0.85"/>
-        <polygon points="40,160 92,104 100,100 96,108" opacity="0.85"/>
-        <polygon points="40,40 96,92 100,100 92,96" opacity="0.85"/>
-      </g>
-      <circle cx="100" cy="100" r="17" fill="#fffdf4" stroke="#ffcc40" stroke-width="3"/>
-      <g fill="#ffd25e">
-        <circle cx="160" cy="40" r="5"/><circle cx="40" cy="40" r="5"/><circle cx="160" cy="160" r="5"/>
-        <circle cx="40" cy="160" r="5"/><circle cx="184" cy="100" r="5"/><circle cx="16" cy="100" r="5"/>
-      </g>
-    </svg>
-    <p class="kicker">Skylanders</p>
-    <h1>Core of Light</h1>
-    <p class="lead">Native PC ports of all six Xbox 360 Skylanders games, and one launcher that sets them up from your own discs. No emulator, made for a controller.</p>
-    <div class="cta">
-      <a class="button primary" href="https://github.com/tsapZ/SkylandersCoreOfLight/releases">Download Core of Light</a>
-      <a class="button" href="https://github.com/users/tsapZ/projects/1">See what's coming</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="home" href="#top"><img src="img/icon.webp" width="36" height="36" alt="">Core of Light</a>
+      <nav aria-label="On this page">
+        <ul>
+          <li><a href="#games">Games</a></li>
+          <li><a href="#works">What works</a></li>
+          <li><a href="#start">Get started</a></li>
+          <li><a href="#help">Help</a></li>
+          <li><a href="#about">Credits</a></li>
+        </ul>
+      </nav>
     </div>
-    <p class="small">Windows 10 and 11 &middot; free and open source &middot; <span id="col-version">newest version on the releases page</span></p>
   </header>
 
-  <main>
-    <section id="games" aria-labelledby="games-title">
-      <h2 id="games-title">The six games</h2>
-      <p class="section-lead">Each one is its own native Windows program, recompiled from the Xbox 360 game. Core of Light installs and updates them for you, or take a game's setup on its own.</p>
-      <div class="games">
-        <article class="game" style="--accent: #5bb85a">
-          <p class="year">2011</p>
-          <h3>Spyro's Adventure</h3>
-          <p>Where it began: the first portal, the Ruins and Kaos.</p>
-          <p class="version" data-repo="SSARecomp"></p>
-          <p class="links"><a href="https://github.com/tsapZ/SSARecomp/releases">Releases</a><a href="https://github.com/tsapZ/SSARecomp">Source</a></p>
-        </article>
-        <article class="game" style="--accent: #e6822a">
-          <p class="year">2012</p>
-          <h3>Giants</h3>
-          <p>The Giants arrive, and the Dread-Yacht sets sail.</p>
-          <p class="version" data-repo="GiantsRecomp"></p>
-          <p class="links"><a href="https://github.com/tsapZ/GiantsRecomp/releases">Releases</a><a href="https://github.com/tsapZ/GiantsRecomp">Source</a></p>
-        </article>
-        <article class="game" style="--accent: #9a5ae0">
-          <p class="year">2013</p>
-          <h3>Swap Force</h3>
-          <p>Top and bottom halves, mixed and matched on the portal.</p>
-          <p class="version" data-repo="SwapForceRecomp"></p>
-          <p class="links"><a href="https://github.com/tsapZ/SwapForceRecomp/releases">Releases</a><a href="https://github.com/tsapZ/SwapForceRecomp">Source</a></p>
-        </article>
-        <article class="game" style="--accent: #2896dc">
-          <p class="year">2014</p>
-          <h3>Trap Team</h3>
-          <p>Catch the villains in traps and play as them.</p>
-          <p class="version" data-repo="TrapTeamRecomp"></p>
-          <p class="links"><a href="https://github.com/tsapZ/TrapTeamRecomp/releases">Releases</a><a href="https://github.com/tsapZ/TrapTeamRecomp">Source</a></p>
-        </article>
-        <article class="game" style="--accent: #dc3c3c">
-          <p class="year">2015</p>
-          <h3>SuperChargers</h3>
-          <p>Vehicles on land, at sea and in the sky.</p>
-          <p class="version" data-repo="SuperChargersRecomp"></p>
-          <p class="links"><a href="https://github.com/tsapZ/SuperChargersRecomp/releases">Releases</a><a href="https://github.com/tsapZ/SuperChargersRecomp">Source</a></p>
-        </article>
-        <article class="game" style="--accent: #f0b428">
-          <p class="year">2016</p>
-          <h3>Imaginators</h3>
-          <p>Build your own Skylander from a creation crystal.</p>
-          <p class="version" data-repo="ImaginatorsRecomp"></p>
-          <p class="links"><a href="https://github.com/tsapZ/ImaginatorsRecomp/releases">Releases</a><a href="https://github.com/tsapZ/ImaginatorsRecomp">Source</a></p>
-        </article>
+  <main id="main">
+    <div class="sky">
+      <section class="hero wrap">
+        <h1><img src="img/core-of-light.webp" width="1040" height="262" alt="Core of Light"></h1>
+        <p class="lead">Play the six Xbox 360 Skylanders games on your PC, from your own discs. No emulator: every game runs as a native program, and one launcher sets them all up.</p>
+        <p class="actions">
+          <a class="button main" href="https://github.com/tsapZ/SkylandersCoreOfLight/releases">Download Core of Light</a>
+          <a class="button" href="https://discord.gg/H86sdTmWG7">Join the Discord</a>
+        </p>
+        <p class="under">Free, for Windows 10 and 11 and for Linux. It's still a beta. The newest version is at the top of the download page.</p>
+      </section>
+
+      <section class="wrap" id="games" aria-labelledby="games-title">
+        <h2 id="games-title">The six games</h2>
+        <ul class="cards">
+          <li class="card g1">
+            <div class="window"><img src="img/emblem-1.webp" width="160" height="160" alt=""><span class="year">2011</span></div>
+            <div class="state">
+              <h3><a href="https://github.com/tsapZ/SSARecomp">Spyro's Adventure</a></h3>
+              <p><strong>28 of 28 levels run</strong></p>
+              <p>Finished by players, Heroic Challenges too.</p>
+            </div>
+          </li>
+          <li class="card g2">
+            <div class="window"><img src="img/emblem-2.webp" width="160" height="160" alt=""><span class="year">2012</span></div>
+            <div class="state">
+              <h3><a href="https://github.com/tsapZ/GiantsRecomp">Giants</a></h3>
+              <p><strong>24 of 24 levels run</strong></p>
+              <p>Played up to the final level, with the arenas.</p>
+            </div>
+          </li>
+          <li class="card g3">
+            <div class="window"><img src="img/emblem-3.webp" width="160" height="160" alt=""><span class="year">2013</span></div>
+            <div class="state">
+              <h3><a href="https://github.com/tsapZ/SwapForceRecomp">Swap Force</a></h3>
+              <p><strong>18 of 18 levels run</strong></p>
+              <p>Played up to the final level, with swappers.</p>
+            </div>
+          </li>
+          <li class="card g4">
+            <div class="window"><img src="img/emblem-4.webp" width="160" height="160" alt=""><span class="year">2014</span></div>
+            <div class="state">
+              <h3><a href="https://github.com/tsapZ/TrapTeamRecomp">Trap Team</a></h3>
+              <p><strong>23 of 23 levels run</strong></p>
+              <p>Played up to chapter 17 of 18, with traps.</p>
+            </div>
+          </li>
+          <li class="card g5">
+            <div class="window"><img src="img/emblem-5.webp" width="160" height="160" alt=""><span class="year">2015</span></div>
+            <div class="state">
+              <h3><a href="https://github.com/tsapZ/SuperChargersRecomp">SuperChargers</a></h3>
+              <p><strong>14 of 14 levels run</strong></p>
+              <p>The first levels and the Academy played.</p>
+            </div>
+          </li>
+          <li class="card g6">
+            <div class="window"><img src="img/emblem-6.webp" width="160" height="160" alt=""><span class="year">2016</span></div>
+            <div class="state">
+              <h3><a href="https://github.com/tsapZ/ImaginatorsRecomp">Imaginators</a></h3>
+              <p><strong>13 of 13 levels run</strong></p>
+              <p>Finished by a player, the whole story.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="wrap note" aria-label="How the levels are tested">
+      <p>How I know: after every bigger change a script loads each story level from a real save and plays it for a while. In the full round of December 15, 2026 every level ran. A script can't tell whether each quest and boss works to the end, so the cards also say how far players and I got by hand. Each card leads to the game's own page.</p>
+    </section>
+
+    <section class="wrap" id="works" aria-labelledby="works-title">
+      <h2 id="works-title">What works</h2>
+      <div class="lead-row">
+        <a class="large" href="img/figures.webp"><img class="shot" src="img/figures.webp" srcset="img/figures-small.webp 720w, img/figures.webp 1276w" sizes="(min-width: 861px) 720px, 92vw" width="1276" height="692" loading="lazy" alt="The launcher's figure page: round placeholders sorted by element, and on the right one figure on a portal with its level, gold, play time and hat."></a>
+        <div>
+          <h3>Your figures, with or without a portal</h3>
+          <p>Plug in your Portal of Power and the games read your toys and save their progress on them, as on the console. The PS3, Wii and PC portals work as they are. An Xbox 360 portal <a href="https://github.com/tsapZ/SkylandersCoreOfLight#help">needs another driver first</a>, and Xbox One portals don't work yet.</p>
+          <p>No portal? When a game asks for a Skylander, a menu with every figure opens by itself.</p>
+        </div>
+      </div>
+      <div class="three">
+        <div>
+          <a class="large" href="img/game-settings.webp"><img class="shot" src="img/game-settings.webp" srcset="img/game-settings-small.webp 720w, img/game-settings.webp 1276w" sizes="(min-width: 861px) 372px, 92vw" width="1276" height="692" loading="lazy" alt="A game's settings in the launcher: preset, resolution, sharpening and more, with an explanation next to them."></a>
+          <h3>A sharper picture</h3>
+          <p>Up to three times the console's 720p, and 60 FPS or more. My PC (Ryzen 5 5600, Radeon RX 6800 XT) holds 60 FPS at 1440p in all six. A laptop without its own graphics card manages less: <a href="https://github.com/tsapZ/SkylandersCoreOfLight#how-fast-it-runs">numbers from players' PCs</a>.</p>
+        </div>
+        <div>
+          <a class="large" href="img/saves.webp"><img class="shot" src="img/saves.webp" srcset="img/saves-small.webp 720w, img/saves.webp 1276w" sizes="(min-width: 861px) 372px, 92vw" width="1276" height="692" loading="lazy" alt="The saves page: two saves on the left, the older versions of one of them on the right."></a>
+          <h3>Saves you can take back</h3>
+          <p>The launcher keeps older versions of your saves, and a figure is backed up before a game first writes over it.</p>
+        </div>
+        <div>
+          <a class="large" href="img/profiles.webp"><img class="shot" src="img/profiles.webp" srcset="img/profiles-small.webp 720w, img/profiles.webp 1276w" sizes="(min-width: 861px) 372px, 92vw" width="1276" height="692" loading="lazy" alt="The profiles page with three example profiles and a card for a new one."></a>
+          <h3>A profile for everyone at home</h3>
+          <p>Each one has its own saves, figures and achievements.</p>
+        </div>
+      </div>
+      <p class="plain">Click a picture to see it large. They leave the games' artwork out. With your own discs set up, the launcher shows the real logos and figures.</p>
+      <h3>Also in all six games</h3>
+      <ul class="also">
+        <li>Two players on one PC, as on the console</li>
+        <li>Controller, or keyboard and mouse</li>
+        <li>Game modes: a Soul Gem run, a Nuzlocke, or a challenge with your own rules</li>
+        <li>A photo mode where the game stands still and you fly the camera</li>
+        <li>Achievements, with a platinum one when a game is done</li>
+        <li>A settings menu in the game itself, on F4</li>
+      </ul>
+    </section>
+
+    <section class="wrap" id="beta" aria-labelledby="beta-title">
+      <h2 id="beta-title">Still a beta</h2>
+      <p class="intro">You can play all six today, but expect rough edges. These parts need the most work:</p>
+      <dl class="beta">
+        <div><dt>Online co-op</dt><dd>Windows only for now. The game runs on one PC, and a friend joins over the internet with their own controller and their own Skylanders. Two players, up to four in Spyro's Adventure. Some strict routers don't let the two PCs connect. <a href="https://github.com/tsapZ/SkylandersCoreOfLight/blob/main/docs/play-together.md">How to play together</a></dd></div>
+        <div><dt>The 3DS games</dt><dd>The launcher also runs the five 3DS Skylanders on Windows, from a dump of your own cartridge. Only European ones for now, and they are less tested than the big six. <a href="https://github.com/tsapZ/SkylandersCoreOfLight#the-3ds-games">More about the 3DS games</a></dd></div>
+        <div><dt>Linux and Steam Deck</dt><dd>The launcher and all six games have Linux downloads. They get less testing than Windows, and not every game reaches 60 FPS on a Steam Deck: Spyro's Adventure ran at about 35 there in a player's report.</dd></div>
+        <div><dt>More than 60 FPS</dt><dd>The games were made for 30 pictures a second. If something moves far too fast, set <em>Frame rate limit</em> to 60 (F4, page <em>Frame rate</em>) and tell me where it was. <a href="https://github.com/tsapZ/SkylandersCoreOfLight/issues/81">All known issues</a></dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap" id="start" aria-labelledby="start-title">
+      <h2 id="start-title">Get started</h2>
+      <div class="start">
+        <ol class="steps">
+          <li><h3>Install Core of Light</h3><p>On the <a href="https://github.com/tsapZ/SkylandersCoreOfLight/releases">download page</a> take <b>CoreOfLightSetup</b> from the newest version and run it. On Linux take the AppImage or the tar.gz.</p></li>
+          <li><h3>Show it your discs</h3><p>Pick them as ISO files or unpacked folders. The launcher checks each one, then downloads and sets up the game for it.</p></li>
+          <li><h3>Pick a game and press A</h3><p>Put a figure on your portal or choose one from the menu. The launcher keeps the games up to date.</p></li>
+        </ol>
+        <div class="need">
+          <h3>What you need</h3>
+          <ul>
+            <li>Your own Xbox 360 discs of the games. Wii and PS3 copies don't work</li>
+            <li>Windows 10 or 11 (64-bit) and a graphics card with DirectX 12, or Linux with Vulkan</li>
+            <li>About 8 GB for each game, 10 GB for SuperChargers</li>
+            <li>Best with a controller. A portal is optional</li>
+          </ul>
+          <p>A PC drive can't read an Xbox 360 disc, but an Xbox 360 can install the game to a USB drive: <a href="https://github.com/tsapZ/SkylandersCoreOfLight#help">how that works</a>. No game files come with this project, and I don't link to any.</p>
+        </div>
       </div>
     </section>
 
-    <section id="features" aria-labelledby="features-title">
-      <h2 id="features-title">What you get</h2>
-      <div class="features">
-        <div class="feature"><h3>Your portal and figures</h3><p>Plug in a Portal of Power and the games read your toys and save their progress on them, as on the console.</p></div>
-        <div class="feature"><h3>No portal? No problem</h3><p>When a game asks for a Skylander, a menu with every figure opens by itself. One button swaps back to the one you played before.</p></div>
-        <div class="feature"><h3>Sharper and smoother</h3><p>Up to 3x the console's 720p, 60 FPS and more, the native 3D picture, ultrawide. Or <em>As on the console</em>, if you like it the way it was.</p></div>
-        <div class="feature"><h3>Your progress is safe</h3><p>Saves and figure files are backed up before the game writes over them. Older versions are one click away.</p></div>
-        <div class="feature"><h3>Settings in every game</h3><p>F4 opens them: graphics, frame rate, language, portal, controls and more.</p></div>
-        <div class="feature"><h3>Achievements and profiles</h3><p>Each game's achievements in the launcher, and profiles with their own figures and saves for everyone at home.</p></div>
+    <section class="wrap" id="help" aria-labelledby="help-title">
+      <h2 id="help-title">Help</h2>
+      <div class="help">
+        <div class="virus">
+          <h3>Your antivirus took a file away</h3>
+          <p>New programs without a paid signature get false alarms now and then, and mine aren't signed yet. You notice it when a game says <em>rexruntime.dll was not found</em>, or when the launcher is gone after an update. To get the file back in Windows:</p>
+          <ol>
+            <li>Open <b>Windows Security</b>, then <b>Virus &amp; threat protection</b> and <b>Protection history</b>.</li>
+            <li>Open the entry with the file's name.</li>
+            <li>Choose <b>Actions</b>, then <b>Restore</b> (or <b>Allow</b>).</li>
+          </ol>
+          <p>Only do this for files from my download pages on GitHub. If it doesn't help, <a href="https://github.com/tsapZ/SkylandersCoreOfLight/issues/new/choose">open an issue</a> with the name of the antivirus and of the file.</p>
+        </div>
+        <div class="other">
+          <h3>"Windows protected your PC"</h3>
+          <p>Click <b>More info</b>, then <b>Run anyway</b>. If there is no such button, it's Smart App Control, which blocks unsigned programs. The games only run with it off, and Windows may only let you turn it on again after a reset, so that's your call.</p>
+          <h3>A disc isn't accepted</h3>
+          <p>Each game is made for the code of one disc, and other pressings with the same code work too. The game's own page lists them. If yours is missing there, tell me.</p>
+          <h3>Something crashed or looks wrong</h3>
+          <p>In the launcher's settings, <b>Report a problem</b> writes one text file to your desktop, without your Windows user name. Drop it into a <a href="https://github.com/tsapZ/SkylandersCoreOfLight/issues/new/choose">new issue</a>.</p>
+        </div>
+      </div>
+      <div class="bar">
+        <p>Questions, ideas, or just want to talk Skylanders?</p>
+        <a class="button" href="https://discord.gg/H86sdTmWG7">Join the Discord</a>
       </div>
     </section>
 
-    <section id="start" aria-labelledby="start-title">
-      <h2 id="start-title">Getting started</h2>
-      <ol class="steps">
-        <li><h3>Install Core of Light</h3><p>Download the setup from the <a href="https://github.com/tsapZ/SkylandersCoreOfLight/releases">releases page</a>. It isn't signed, so Windows may say "Windows protected your PC": More info, then Run anyway.</p></li>
-        <li><h3>Add your disc</h3><p>Point it at your own Xbox 360 disc as an ISO file or an unpacked folder. It sets the game up from it; no game data comes with the download.</p></li>
-        <li><h3>Play</h3><p>Pick the game and press A. Put your figures on the portal, or choose them from the menu.</p></li>
-      </ol>
-    </section>
-
-    <section id="community" aria-labelledby="community-title">
-      <h2 id="community-title">Made with the players</h2>
-      <p class="section-lead">Many things in the games came from people who play them: an idea in an issue, a bug report with a log, a test with a portal I don't have. Thank you.</p>
-      <ul class="thanks">
+    <section class="wrap" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">Source and credits</h2>
+      <div class="about">
+        <div>
+          <h3>Made for myself, with AI</h3>
+          <p>I wanted to play my own Skylanders on my PC, and I share it in case you want that too. To be upfront about it: almost all of the code was written by Claude, an AI. I decided what to build, said what was broken, tested it and played the games a lot. If AI-made projects aren't your thing, that's fair.</p>
+          <h3>Source code</h3>
+          <ul>
+            <li><a href="https://github.com/tsapZ/SkylandersCoreOfLight">Core of Light</a>, the launcher</li>
+            <li>The games: <a href="https://github.com/tsapZ/SSARecomp">Spyro's Adventure</a>, <a href="https://github.com/tsapZ/GiantsRecomp">Giants</a>, <a href="https://github.com/tsapZ/SwapForceRecomp">Swap Force</a>, <a href="https://github.com/tsapZ/TrapTeamRecomp">Trap Team</a>, <a href="https://github.com/tsapZ/SuperChargersRecomp">SuperChargers</a>, <a href="https://github.com/tsapZ/ImaginatorsRecomp">Imaginators</a></li>
+            <li><a href="https://github.com/tsapZ/3dsrecomp">3dsrecomp</a>, the 3DS games</li>
+            <li><a href="https://github.com/users/tsapZ/projects/1">The roadmap</a>, what I'm working on</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Credits</h3>
+          <ul>
+            <li><a href="https://github.com/morpheus284">morpheus284</a> drew the sky, the frames and the icon you see here and in the launcher, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. I scaled and cropped them, made the sky a little darker and switched off some of the icon's lights on the cards</li>
+            <li><a href="https://github.com/TheBiemGamer">TheBiemGamer</a> made <a href="https://github.com/TheBiemGamer/skylanders-portal">skylanders-portal</a> and the <a href="https://github.com/TheBiemGamer/GiantsRecomp">first Giants port</a>, which started it all</li>
+            <li><a href="https://github.com/rexglue/rexglue-sdk">ReXGlue</a> is the kit the games are recompiled with</li>
+            <li><a href="https://github.com/mitch030504">mitch030504</a> ported the launcher and the games to Linux</li>
+            <li><a href="https://github.com/SkyP4tcher">SkyP4tcher</a> made the converters for the Wii U figures</li>
+            <li>The font is <a href="https://github.com/notofonts/latin-greek-cyrillic">Noto Sans</a>, under the <a href="fonts/OFL.txt">SIL Open Font License</a></li>
+          </ul>
+        </div>
+      </div>
+      <details>
+        <summary>Players who helped with ideas, tests and reports</summary>
+        <ul class="thanks">
         <li><a href="https://github.com/tsapZ/SkylandersCoreOfLight/issues/78">morpheus284</a> designed the launcher's new look and asked for the monitor setting</li>
         <li><a href="https://github.com/tsapZ/SkylandersCoreOfLight/issues/65">SisterCrtny</a> asked for a shorter Skylander intro in every game and for the villains' pictures on traps</li>
         <li><a href="https://github.com/tsapZ/TrapTeamRecomp/issues/22">MythicFunkable</a> tested the Xbox 360 portal</li>
@@ -162,29 +265,17 @@
         <li><a href="https://github.com/tsapZ/SkylandersCoreOfLight/issues/118">BL445</a> asked for the Scandinavian languages</li>
         <li><a href="https://github.com/tsapZ/SkylandersCoreOfLight/issues/71">darkmattereli-hue</a> had the idea for the Soul Gem run</li>
         <li><a href="https://github.com/tsapZ/SkylandersCoreOfLight/issues/71">plotylty</a> recorded the Trap Team pickups that showed where the game keeps its Soul Gems</li>
-      </ul>
-      <div class="cards">
-        <a class="card" href="https://github.com/users/tsapZ/projects/1"><h3>Roadmap</h3><p>What's planned, in progress and in the next update.</p></a>
-        <a class="card" href="https://github.com/tsapZ/SkylandersCoreOfLight/discussions"><h3>Discussions</h3><p>Questions, ideas and your setups.</p></a>
-        <a class="card" href="https://github.com/tsapZ/SkylandersCoreOfLight/issues/80"><h3>Report a bug</h3><p>How to send a report that gets fixed fast.</p></a>
-      </div>
-    </section>
-
-    <section id="faq" aria-labelledby="faq-title">
-      <h2 id="faq-title">Questions</h2>
-      <details><summary>Is this an emulator?</summary><p>No. Each game's code is recompiled into a Windows (and Linux) program, so it runs natively: higher resolutions, 60 FPS and more, a settings menu, the portal menu. Emulators like Dolphin or Xenia run the original game instead; both are fine ways to play.</p></details>
-      <details><summary>What do I need?</summary><p>Windows 10 or 11 (or Linux) and your own Xbox 360 disc of the game, as an ISO file or an unpacked folder. A Portal of Power is optional. Spyro's Adventure and Giants take any region's disc; for the other four the European disc is the one tested so far, and testers with a US disc are very welcome.</p></details>
-      <details><summary>Linux and the Steam Deck?</summary><p>Core of Light and all six games have Linux downloads (x86-64) next to the Windows ones, thanks to mitch030504's port. They run on the Steam Deck too; Spyro's Adventure is still slow there, which I'm looking into. Reports help.</p></details>
-      <details><summary>Does it cost anything?</summary><p>No. It's free and open source.</p></details>
-      <details><summary>How was it made?</summary><p>To be upfront about it: almost all of the code was written by <a href="https://claude.ai">Claude</a> in Claude Code, the recompile setup, the fixes, the portal menu, the launcher and the installers. I decided what to build, said what was broken and played the games a lot. If AI-made projects aren't your thing, that's fair.</p></details>
+        </ul>
+        <p>And everybody on GitHub and Discord who isn't on this list yet. Thank you.</p>
+      </details>
     </section>
   </main>
 
   <footer>
-    <p>Built on <a href="https://github.com/rexglue/rexglue-sdk">ReXGlue</a>, the static recompilation SDK, and <a href="https://github.com/TheBiemGamer/skylanders-portal">skylanders-portal</a> by TheBiemGamer, whose <a href="https://github.com/TheBiemGamer/GiantsRecomp">GiantsRecomp</a> started it all.</p>
-    <p class="legal">Unofficial fan project. Not affiliated with or endorsed by Activision, Toys for Bob or Vicarious Visions. Skylanders is a trademark of its owners. No game data or artwork comes with it: the games take everything from your own discs.</p>
+    <div class="wrap">
+      <p>An unofficial fan project, not affiliated with or endorsed by Activision, Toys for Bob or Vicarious Visions. Skylanders is a trademark of its owners. No game data or game artwork comes with it: you need your own copies of the games.</p>
+      <p>This page has no trackers and no cookies.</p>
+    </div>
   </footer>
-
-  <script src="script.js" defer></script>
 </body>
 </html>
