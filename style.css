@@ -83,6 +83,7 @@ main > .note { padding-top: 2rem; color: var(--dim); }
 .lead-row p, .three p, .also, .beta dd, .steps p, .need, .help p, .help ol, .about p, .about ul { color: var(--dim); }
 .three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 3rem; }
 .three h3 { margin-top: 1rem; }
+@media (min-width: 861px) { .two { grid-template-columns: repeat(2, 1fr); } }
 .plain { margin: 1.75rem 0 2.5rem; color: var(--dim); font-size: .9375rem; }
 .also { columns: 2; column-gap: 2.5rem; padding-left: 1.25rem; }
 .also li { break-inside: avoid; margin-bottom: .375rem; }

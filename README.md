@@ -14,6 +14,6 @@ No game artwork. The pictures:
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Scaled, cropped and converted; the emblems have some of their
   lights switched off, the sky is a little darker, and the phone's one fades into plain blue at the bottom.
 - `img/core-of-light.webp` is the launcher's own lettering.
-- The other four are pages of the launcher, taken with `--no_game_art`.
+- The other six are pages of the launcher, taken with `--no_game_art`.
 
 `fonts/` holds Noto Sans, cut down to the Latin letters, under the SIL Open Font License (`fonts/OFL.txt`).
